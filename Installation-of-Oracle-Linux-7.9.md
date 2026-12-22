@@ -8,6 +8,10 @@
 <img width="1919" height="1014" alt="image" src="https://github.com/user-attachments/assets/7cd10414-caad-4224-a035-b93a67bf6d87" />
 # Step 5
 <img width="1909" height="1012" alt="image" src="https://github.com/user-attachments/assets/a06ce2c2-2a7a-41c7-969d-dd873db9bc68" />
+# Step 6
+<img width="1919" height="1016" alt="image" src="https://github.com/user-attachments/assets/cacfad0d-0662-42bc-a79a-81c2ef82413b" />
+
+
 
 
 
