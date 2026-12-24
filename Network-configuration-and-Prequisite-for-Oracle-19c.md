@@ -66,6 +66,9 @@ Ctrl+C
 
 <img width="1898" height="784" alt="image" src="https://github.com/user-attachments/assets/d66c3e90-1549-4267-84a1-dc909688a86d" />
 
+<img width="1507" height="324" alt="image" src="https://github.com/user-attachments/assets/bba3b9e8-f2db-47fd-b861-2c3cbb106d88" />
+
+
 
 
 
