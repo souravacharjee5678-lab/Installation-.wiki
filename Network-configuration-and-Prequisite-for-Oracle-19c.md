@@ -68,6 +68,13 @@ Ctrl+C
 
 <img width="1507" height="324" alt="image" src="https://github.com/user-attachments/assets/bba3b9e8-f2db-47fd-b861-2c3cbb106d88" />
 
+## Step 13 Unzip Oracle 19C Software to Oracle Home 
+
+<img width="1919" height="652" alt="image" src="https://github.com/user-attachments/assets/a725a8ad-98ab-4652-84c8-f278b559b6f9" />
+
+
+
+
 
 
 
