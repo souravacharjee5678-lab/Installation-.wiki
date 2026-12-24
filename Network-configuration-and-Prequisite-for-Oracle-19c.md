@@ -22,5 +22,21 @@ Ctrl+C
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2c64d424-c835-4dbe-b71e-440f004842a1" />
 
 
+## Step 2 Oracle Password Change 
+
+<img width="1426" height="254" alt="image" src="https://github.com/user-attachments/assets/489b1769-9bdf-4b6b-ba12-e4c8558e3157" />
+
+## Step 3
+
+<img width="1219" height="406" alt="image" src="https://github.com/user-attachments/assets/a797132e-40ed-4142-ad10-3c2e746704c1" />
+
+## Step 4 SELINUX = Permissive
+
+<img width="1919" height="1012" alt="image" src="https://github.com/user-attachments/assets/e31a45a1-39e3-43de-81fd-37bf9d75899f" />
+
+
+
+
+
 
 
