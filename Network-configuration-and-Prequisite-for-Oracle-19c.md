@@ -46,6 +46,11 @@ Ctrl+C
 
 <img width="1320" height="638" alt="image" src="https://github.com/user-attachments/assets/8310247b-c1e2-45a0-8214-cf1d2cfc5bf7" />
 
+## Step 8 Sharing Oracle 19C Software 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/195e7c1b-cc0d-4f63-b583-3cc58d152660" />
+
+
 
 
 
