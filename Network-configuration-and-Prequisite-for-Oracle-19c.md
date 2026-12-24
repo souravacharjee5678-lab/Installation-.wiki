@@ -42,6 +42,11 @@ Ctrl+C
 
 <img width="1882" height="944" alt="image" src="https://github.com/user-attachments/assets/91adaace-ccd0-40da-bbd5-078b6ee5bc93" />
 
+## Step 7 Change Owner and Change permission 
+
+<img width="1320" height="638" alt="image" src="https://github.com/user-attachments/assets/8310247b-c1e2-45a0-8214-cf1d2cfc5bf7" />
+
+
 
 
 
