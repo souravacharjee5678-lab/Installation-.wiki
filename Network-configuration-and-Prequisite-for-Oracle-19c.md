@@ -62,6 +62,11 @@ Ctrl+C
 
 <img width="1770" height="978" alt="image" src="https://github.com/user-attachments/assets/2f24b517-efc7-4ed0-914b-117c2eccdb39" />
 
+## Step 12
+
+<img width="1898" height="784" alt="image" src="https://github.com/user-attachments/assets/d66c3e90-1549-4267-84a1-dc909688a86d" />
+
+
 
 
 
