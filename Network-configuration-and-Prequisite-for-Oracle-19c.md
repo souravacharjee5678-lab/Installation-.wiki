@@ -50,6 +50,11 @@ Ctrl+C
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/195e7c1b-cc0d-4f63-b583-3cc58d152660" />
 
+## Step 9 Add Shared Folders 
+
+<img width="1919" height="1003" alt="image" src="https://github.com/user-attachments/assets/cbeb73df-784d-4d02-aff7-550e8dcf9429" />
+
+
 
 
 
