@@ -34,6 +34,11 @@ Ctrl+C
 
 <img width="1919" height="1012" alt="image" src="https://github.com/user-attachments/assets/e31a45a1-39e3-43de-81fd-37bf9d75899f" />
 
+## Step 5 Firewall Stop and Disable
+
+<img width="1416" height="524" alt="image" src="https://github.com/user-attachments/assets/7b8323f1-4019-45f3-8a51-19e2853a0869" />
+
+
 
 
 
