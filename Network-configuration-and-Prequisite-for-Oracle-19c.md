@@ -38,6 +38,11 @@ Ctrl+C
 
 <img width="1416" height="524" alt="image" src="https://github.com/user-attachments/assets/7b8323f1-4019-45f3-8a51-19e2853a0869" />
 
+## Step 6 Create Oracle Home Directory 
+
+<img width="1882" height="944" alt="image" src="https://github.com/user-attachments/assets/91adaace-ccd0-40da-bbd5-078b6ee5bc93" />
+
+
 
 
 
