@@ -7,5 +7,9 @@
 ## Step 3 Change path to directory dbhome_1
 <img width="1690" height="1012" alt="image" src="https://github.com/user-attachments/assets/0fd8abad-3590-4add-a30a-132e27d00559" />
 
+## Step 4
+<img width="1770" height="1013" alt="image" src="https://github.com/user-attachments/assets/44a4e252-0a21-4977-85b5-ebd2304df819" />
+
+
 
 
