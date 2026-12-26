@@ -17,6 +17,10 @@
 ## Step 6
 <img width="1904" height="1022" alt="image" src="https://github.com/user-attachments/assets/c15f748d-b092-491f-b47a-db4a03016ea5" />
 
+## Step 7
+<img width="1853" height="1021" alt="image" src="https://github.com/user-attachments/assets/59d83f3d-79d9-4d91-b0b4-1de3633d44f3" />
+
+
 
 
 
